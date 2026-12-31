@@ -40,7 +40,7 @@ Planejador de builds para **Monster Hunter: World** (e Iceborne) — catálogo d
 
 ```bash
 # 1. Clone
-git clone https://github.com/PretoZuim/mh.git
+git clone https://github.com/Arthur-Alvs/mh.git
 cd mh
 
 # 2. Instale dependências
